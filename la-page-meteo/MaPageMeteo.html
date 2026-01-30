@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tableau de Bord Météo de <votre nom></title>
+    <link rel="stylesheet" href="MaPageMeteo.CSS">
+</head>
+<body>
+    <header>
+    <h1>Tableau de Bord Météo</h1>
+    <p>Dernière mise à jour : <span id="update-time">--:--</span></p>
+    <img id="weather-icon" src="" alt="Icône météo" />
+</header>
+    <main class="dashboard">
+    <section class="weather-info">
+        <h2>Température</h2>
+        <p id="temperature">-- °C</p>
+    </section>
+    <section class="weather-info">
+        <h2>Vitesse du Vent</h2>
+        <p id="wind-speed">-- m/s</p>
+    </section>
+    <section class="weather-info">
+        <h2>Direction du Vent</h2>
+        <p id="wind-direction">-- °</p>
+    </section>
+    <section class="weather-info">
+        <h2>Humidité</h2>
+        <p id="humidity">-- %</p>
+    </section>
+    <section class="weather-info">
+        <h2>Pression Atmosphérique</h2>
+        <p id="pressure">-- hPa</p>
+    </section>
+    <section class="weather-info">
+     <h2>Lever et Coucher du Soleil</h2>
+     <p><strong>Lever du soleil :</strong>
+     <span id="sunrise"></span></p>
+     <p><strong>Coucher du soleil :</strong>
+     <span id="sunset"></span></p>
+</section>
+</main>
+</body>
+</html>
+<head>
+    <script src="MaPageMeteo.js"></script>
+</head>
